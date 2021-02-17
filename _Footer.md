@@ -1,1 +1,1 @@
-Université Rennes 1
+https://tuxmlweb.istic.univ-rennes1.fr
