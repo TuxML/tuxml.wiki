@@ -5,5 +5,3 @@ Welcome to the TuxML wiki!
 * [Commands sample](Commands-sample)
 
 * [Developpers](Developpers)
-
-* [DATA : https://tuxmlweb.istic.univ-rennes1.fr](https://tuxmlweb.istic.univ-rennes1.fr)
