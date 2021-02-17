@@ -9,5 +9,5 @@ Summary :
 Bienvenue sur le wiki de TuxML !
 
 Sommaire :  
-* [Premier lancement](../Premier-lancement)
-  *  [Démarrer rapidement](../Premier-lancement/Demarrer-rapidement)
+* [Premier lancement](Premier-lancement)
+  *  [Démarrer rapidement](Premier-lancement/Demarrer-rapidement)
