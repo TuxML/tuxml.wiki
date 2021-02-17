@@ -1,10 +1,4 @@
 Welcome to the TuxML wiki!
 
+First use of TuxML ? Let's go to  
 ===> [Quick Start](Quick-Start)
-
-***
-
-Bienvenue sur le wiki de TuxML !
-
-Vous souhaitez utiliser TuxML pour la première fois ?
-===> [Démarrer rapidement](Demarrer-rapidement)
