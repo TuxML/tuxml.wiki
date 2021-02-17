@@ -1,8 +1,8 @@
 Welcome to the TuxML wiki!
 
 Summary :  
-* [Getting-Started](../Getting-Started)
-  *  [Quick Start](../Getting-Started/Quick-Start)
+* [Getting-Started](Getting-Started)
+  *  [Quick Start](Getting-Started/Quick-Start)
 
 ***
 
