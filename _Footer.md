@@ -1,1 +1,1 @@
-TuxML
+Université Rennes 1
