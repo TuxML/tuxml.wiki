@@ -117,7 +117,6 @@ will help to predict some aspects of the kernel depending on the configuration.
 
 ## Advanced use case : Compilation inside Docker Tuxml
 
-(Related to issue [#140](https://github.com/TuxML/ProjetIrma/issues/140))
 TODO: maybe add some screenshots
 
 The goal of this tutorial is to use the docker container in order to build a specific
