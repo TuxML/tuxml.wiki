@@ -1,3 +1,4 @@
+<sub>Last update : 2018-2019</sub>
 # User's documentation
 
 In this page, you will find all useful details for an user to go further in this
@@ -8,10 +9,13 @@ All the information below can be found in our [User manual](files/User_Manual.pd
 
 Table of content :
 
-- [Python script entry point : kernel_generator.py](#python-script-entry-point--kernel_generatorpy)
-- [Sample generation workflow](#sample-generation-workflow)
-- [Database structure : what do we retrieve?](#database-structure--what-do-we-retrieve)
-- [Advanced use case : Compilation inside Docker Tuxml](#advanced-use-case--compilation-inside-docker-tuxml)
+- [User's documentation](#users-documentation)
+  - [Python script entry point : kernel_generator.py](#python-script-entry-point--kernel_generatorpy)
+    - [1. Goals and functionalities](#1-goals-and-functionalities)
+    - [2. How to use it](#2-how-to-use-it)
+  - [Sample generation workflow](#sample-generation-workflow)
+  - [Database structure : what do we retrieve?](#database-structure--what-do-we-retrieve)
+  - [Advanced use case : Compilation inside Docker Tuxml](#advanced-use-case--compilation-inside-docker-tuxml)
 
 ## Python script entry point : kernel_generator.py
 ### 1. Goals and functionalities
