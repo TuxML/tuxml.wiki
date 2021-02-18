@@ -1,4 +1,4 @@
- <font size="1"> Last update : 2020-2021</font> 
+<sub>Last update : 2020-2021</sub>
 
 ![TuxML's logo](https://raw.githubusercontent.com/TuxML/ProjetIrma/master/miscellaneous/informations/tuxml_logo.png)
 # Why TuxML?
