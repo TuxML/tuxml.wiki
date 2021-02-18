@@ -1,4 +1,4 @@
-- [Home page](/)
+- [Home page](home)
 - [Get started](Get_started)
 - [Users' documentation](User_documentation)
 - [Developers' documentation](index_developers_doc)
