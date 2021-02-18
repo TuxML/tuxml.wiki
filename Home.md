@@ -9,7 +9,7 @@ The Linux kernel has near 14 000 options allowing to provide an infinity of diff
 The wiki is separated in 4 main part :
 
 - [Get started](Get_started)
-- [Users' documentation](hUser_documentation)
+- [Users' documentation](User_documentation)
 - [Developers' documentation](index_developers_doc)
 
 You can also navigate inside the wiki by using the sidebar.
