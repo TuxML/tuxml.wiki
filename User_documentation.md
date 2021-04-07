@@ -81,7 +81,7 @@ Here are some examples to get you started:
 ### 4. Check results
 
 - TuxML Website: https://tuxmlweb.istic.univ-rennes1.fr
-- Local generated .json: This function in not available currently (**Development in progress**)
+- Local generated .json: if you use the argument `--json` you will find a json file locally with the result of the compilation in the root folder `Json/`
 
 ## What's next
 
