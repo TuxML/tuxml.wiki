@@ -20,7 +20,8 @@ Table of content :
 
 - python3
 - docker
-- internet access (at least for the first use to get docker images, soon it will not necessary anymore for check results)
+- internet access (at least for the first use to get docker images and needed if you want to send results to database)
+
 ### 2. How to use it
 ```bash
 $ python3 kernel_generator.py --help
