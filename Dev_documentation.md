@@ -1,3 +1,10 @@
+TO COMPLETE - APRIL 2021
+- Generate TuxML Image
+- Delete old generated images
+- Mount dev source folder for fast development
+- Run compile when you are inside a container for testing
+- How work the API to send results
+
 <sub>Last update : 2018-2019</sub>
 
 Here is our [code recovery manual](files/Reuse_The_Code_Manual.pdf "Reuse the code manual"). You will find an overview as well as information on our tools and scripts, and the operation of the project
