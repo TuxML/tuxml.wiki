@@ -25,7 +25,15 @@ This option is more detailed here (ADD LINK HERE ***) but if you modify the dock
 
 ## How to delete old images of TuxML ?
 
-TODO
+When you want to regenerate the images of TuxML after developppement, you need to remove old images before.
+ 
+Be careful if you use docker for others projects than TuxML, these commands will stop and delete all running container; but don't worry it will delete only docker images of TuxML :
+```sh
+docker stop $(docker ps -a -q); 
+docker rm -f $(docker ps -a -q); 
+docker rmi $(docker images | grep 'tuxml/')
+docker image prune -f
+```
 
 ## How to mount your code without generate images when debugging ?
 
