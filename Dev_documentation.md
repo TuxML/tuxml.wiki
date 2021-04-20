@@ -1,4 +1,4 @@
-MAY 2021 :
+<sub>Last update : 2020-2021 (may 2021)</sub>
 
 ## How to (re)generate TuxML images
 
@@ -18,7 +18,7 @@ For help the developpers a bash script is available : `./scripts_bash/generate_i
 
 For finish, it's interesting to know that there are a way who permit to don't always need to regenerate images when you are in a developpment session and if you need to try and debug your code before you want to generate the images.
 
-You wan use the specific options `--mount_host_dev` like :
+You wan use the specific options `--mount_host_dev` like :  
 `python3 kernel_generator.py --local --dev 1 --tiny --mount_host_dev`
 
 This option is more detailed here (ADD LINK HERE ***) but if you modify the dockerfile you will still need to regenerate images, this option can not modify the "core" of the images, it only mount the modify sources of TuxML inside the images.
@@ -37,11 +37,14 @@ docker image prune -f
 
 ## How to mount your code without generate images when debugging ?
 
-TODO
+If you are in developpment and if you need to try your code or debbuging you can use the specific options `--mount_host_dev` :  
+`python3 kernel_generator.py --local --dev 1 --tiny --mount_host_dev`
 
-## How to debug inside a running TuxML container ?
+This option will mount your modified code inside the docker container of TuxML.  
+It will works if your modifications are not in the Dockerfiles of TuxML and are only in the source code of TuxML.
 
-TODO
+Be carefull this modification will be only in local, and temporary, if you need to permit other users to use your modifications youw will need to regenerate the images of TuxML and upload them to the repositories.
+
 
 ## How work the API ?
 
@@ -56,13 +59,11 @@ TODO
 TODO
 
 
-<sub>Last update : 2018-2019</sub>
 
-Here is our [code recovery manual](files/Reuse_The_Code_Manual.pdf "Reuse the code manual"). You will find an overview as well as information on our tools and scripts, and the operation of the project
+## How to debug inside a running TuxML container ?
 
-## Advanced use case : Compilation inside Docker Tuxml
 
-TODO: maybe add some screenshots
+TODO
 
 The goal of this tutorial is to use the docker container in order to build a specific
 kernel configuration, in order to do that we need to manipulate the container.
@@ -106,9 +107,6 @@ and then do what you have to do, that is installing dependencies through apt or 
 
 (as an example if you need git: "apt install git")
 
-
-## 2
-
-```
-4.2  Compilation and boot testing with specific optionsYou may want to test a specific configuration, e.g to study the impact ofsome options. In order to do this, you can use kernel_generator.py and give it theconfiguration file that you want to test (use –config followed by the path to the.config file).Starting from a basic configuration, here is a command to switch an optionwith bash. To disable an option :sed's|CONFIG_<option>=y|# CONFIG_<option> is not set|'-i .configTo activate a disabled option :sed's|# CONFIG_<option> is not set|CONFIG_<option>=y|'-i .configNote : this method is only for the study of options and their impact, andyou should be careful about the dependancies before any changings. You can findinformation about an option and its dependencies here :https://cateee.net/lkddb/web-lkddb/10
-```
+## OTHERS
+<sub>Last update : 2018-2019</sub>
+Here is our [code recovery manual](files/Reuse_The_Code_Manual.pdf "Reuse the code manual"). You will find an overview as well as information on our tools and scripts, and the operation of the project
