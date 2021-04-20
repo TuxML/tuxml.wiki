@@ -1,9 +1,52 @@
-TO COMPLETE - APRIL 2021
-- Generate TuxML Image
-- Delete old generated images
-- Mount dev source folder for fast development
-- Run compile when you are inside a container for testing
-- How work the API to send results
+MAY 2021 :
+
+## How to (re)generate TuxML images
+
+When you modify the source of TuxML you will need to regenerate de docker images of TuxML for use it.  
+This need is specific for every changement of source code in the folder `./compilation`.  
+
+Before use it, you should delete the old images of TuxML, it's detailed here (ADD LINK HERE ***)
+
+You should execute the script `docker_image_tuxml.py` with `python3` who is inside the folder `./docker_management` :  
+```sh
+cd docker_management/ ;
+python3 docker_image_tuxml.py -f ;
+cd ../ ;
+```
+
+For help the developpers a bash script is available : `./scripts_bash/generate_images.sh`
+
+For finish, it's interesting to know that there are a way who permit to don't always need to regenerate images when you are in a developpment session and if you need to try and debug your code before you want to generate the images.
+
+You wan use the specific options `--mount_host_dev` like :
+`python3 kernel_generator.py --local --dev 1 --tiny --mount_host_dev`
+
+This option is more detailed here (ADD LINK HERE ***) but if you modify the dockerfile you will still need to regenerate images, this option can not modify the "core" of the images, it only mount the modify sources of TuxML inside the images.
+
+## How to delete old images of TuxML ?
+
+TODO
+
+## How to mount your code without generate images when debugging ?
+
+TODO
+
+## How to debug inside a running TuxML container ?
+
+TODO
+
+## How work the API ?
+
+TODO
+
+## How modify Dockerfiles ?
+
+TODO
+
+## What is the principals sections of code ?
+
+TODO
+
 
 <sub>Last update : 2018-2019</sub>
 
