@@ -2,3 +2,4 @@
 - [Get started](Get_started)
 - [User's documentation](User_documentation)
 - [Developer's documentation](Dev_documentation)
+  - [how-to-regenerate-tuxml-images](Dev_documentation#how-to-regenerate-tuxml-images)
