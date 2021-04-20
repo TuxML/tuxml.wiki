@@ -46,15 +46,22 @@ It will works if your modifications are not in the Dockerfiles of TuxML and are 
 Be carefull this modification will be only in local, and temporary, if you need to permit other users to use your modifications youw will need to regenerate the images of TuxML and upload them to the repositories.
 
 
-## How work the API ?
+## How works the API ?
+
+For send the compilation data generated, the python script of TuxML send all the informations to the TuxML API who is in charge to contact safely the database.
+
+The API of TuxML is developped by an other part of the TuxML team and is host in a specific server.  
+The sources are on an other git. (more info in the specific documentation of TuxML Web)
+
+If you are a developper of TuxML, you need to know 2 main thing :  
+- the API manager is `./compilation/apiManager.py`, usefull if you need to modify the connection to the API
+- the content send to the API is in the format "json" and is created in `./compilation/main.py`
+
+## How to modify Dockerfiles ?
 
 TODO
 
-## How modify Dockerfiles ?
-
-TODO
-
-## What is the principals sections of code ?
+## What is the mains sections of code ?
 
 TODO
 
