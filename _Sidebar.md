@@ -3,6 +3,6 @@
 - [User's documentation](User_documentation)
 - [Developer's documentation](Dev_documentation)
   - [How to (re)generate TuxML images](Dev_documentation#how-to-regenerate-tuxml-images)
-  - [How to delete old images of TuxML ?](how-to-delete-old-images-of-tuxml-)
+  - [How to delete old images of TuxML ?](Dev_documentation#how-to-delete-old-images-of-tuxml-)
   - [How to mount your code without generate images when debugging ?](Dev_documentation#how-to-mount-your-code-without-generate-images-when-debugging-)
   - [How to debug inside a running TuxML container ?](Dev_documentation#how-to-debug-inside-a-running-tuxml-container-)
