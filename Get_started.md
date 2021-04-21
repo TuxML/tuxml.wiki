@@ -11,16 +11,16 @@ All the possible arguments are documented in the [User's documentation](User_doc
 
 - A simple compilation:
   `python3 kernel_generator.py` 
-- With unit testing: **TO CHECK**
+- With unit testing: 
   `python3 kernel_generator.py --unit_testing` 
 - With a custom .config file: **TO CHECK**
   `python3 kernel_generator.py --config /.config` 
-- With gcc version 8 : **TO CHECK**
+- With gcc version 8 :
   `python3 kernel_generator.py --compiler gcc8` 
-- Running 100 compilations on 2 cpu cores: **TO CHECK**
+- Running 100 compilations on 2 cpu cores:
   `python3 kernel_generator.py 100 -n 2` or 
   `python3 kernel_generator.py 100 --number_cpu 2` 
-- Running 4 compilations on 16 cpu cores with kernel version 4.15.1: **TO CHECK**
+- Running 4 compilations on 16 cpu cores with kernel version 4.15.1:
    `python3 kernel_generator.py 4 -n 16 --linux_version 4.15.1` 
 
 ### What's next
