@@ -21,7 +21,7 @@ For finish, it's interesting to know that there are a way who permit to don't al
 You wan use the specific options `--mount_host_dev` like :  
 `python3 kernel_generator.py --local --dev 1 --tiny --mount_host_dev`
 
-This option is more detailed here (ADD LINK HERE ***) but if you modify the dockerfile you will still need to regenerate images, this option can not modify the "core" of the images, it only mount the modify sources of TuxML inside the images.
+This option is more detailed here (ADD LINK HERE ***).
 
 ## How to delete old images of TuxML ?
 
@@ -41,7 +41,6 @@ If you are in developpment and if you need to try your code or debbuging you can
 `python3 kernel_generator.py --local --dev 1 --tiny --mount_host_dev`
 
 This option will mount your modified code inside the docker container of TuxML.  
-It will works if your modifications are not in the Dockerfiles of TuxML and are only in the source code of TuxML.
 
 Be carefull this modification will be only in local, and temporary, if you need to permit other users to use your modifications youw will need to regenerate the images of TuxML and upload them to the repositories.
 
@@ -59,60 +58,50 @@ If you are a developper of TuxML, you need to know 2 main thing :
 
 ## How to modify Dockerfiles ?
 
-TODO
+Sometimes you will need to add some specific package or new configurations for do the kernel compilation.
+
+To modify the dockerfiles who do the compilation of the linux kernel you should modify the file :  
+`./docker_management/settings_image_tuxml.py`
+
+If you don't know Dockerfile, you should follow a part of the docker documentation :  
+[Dockerfile reference](https://docs.docker.com/engine/reference/builder/)
 
 ## What is the mains sections of code ?
 
-TODO
-
-
+- main script : `./kernel_generator.py`
+  - start docker container with specified options
+- docker configuration : `./docker_management/`
+  - dockerfiles `./docker_management/settings_image_tuxml.py`
+  - script who manage docker images `./docker_management/docker_image_tuxml.py`
+- kernel compilation : `./compilation/`
+  - main script who do compilation `./compilation/main.py`
+    - compile
+    - generate json data to send
+  - send to the API `./compilation/apiManager.py`
+    - specify method to be connect to the TuxML API
+- scripts bash : `./script_bash/`
+  - tests
+  - generate images
+  - flush data
 
 ## How to debug inside a running TuxML container ?
 
+If you need to try some manual kernel compilation or to test specific part of your developpement, it will be usefull to go inside a docker container of TuxML for run the commands who need :
 
-TODO
-
-The goal of this tutorial is to use the docker container in order to build a specific
-kernel configuration, in order to do that we need to manipulate the container.
-
-First of all we need to install the docker image locally if it isn't done yet.
-using this command you can download the image: 
-```sh 
-$ python3 kernel_generator.py 1 --tiny 
-```
-
-first we need to run the container based on the tuxml/tuxml:prod, then copy the file, you can use this command to run a container:
 ```sh
-$ docker run -it tuxml/tuxml:prod
+docker run -it tuxml/tuxml-gcc6:dev
 ```
 
-(to list all images use: ```
-$ docker images``` or ```$ docker image ls``` -> same output)
+You can also copy file inside the container by docker command (check the documentation of docker for more examples) :
+`~$ docker cp <file> <container-id>:/<rest of the path>`
 
-this will open you a shell inside the container, from that point you could exit the container to start it again then copy then attach.
-or you could simply open another terminal, list the running containers, and then copy your file in the right one.
-
-- open another terminal
-- use ``` $ docker container ls``` to find your container's id or alias (funny two words names).
-- then: ```$ docker cp <file> <container-id>:/<rest of the path>``` 
-
-so as an example: 
+Example :
 ```sh
-$ docker cp .config objective_montalcini:/TuxML/linux-4.13.3/.config
+~$ docker ps
+CONTAINER ID        IMAGE                  COMMAND             CREATED             STATUS              PORTS               NAMES
+213ef20be8ab        tuxml/tuxml-gcc6:dev   "bash"              24 seconds ago      Up 23 seconds                           funny_keller 
+~$ docker cp test.py 213ef20be8ab:/source/test.py
 ```
-
-The other method (one terminal):
-- exit the shell with the "exit" command.
-- restart the container, to know which one it is used ```$ docker container ls -a```, once you find it use: ```$ docker restart <container-id>```
-- then: ```$ docker cp <file> <container-id>:/<rest of the path>``` 
-Example:
-```sh
-$ docker cp .config objective_montalcini:/TuxML/linux-4.13.3/.config"
-```
-
-and then do what you have to do, that is installing dependencies through apt or using make on the kernel to see what happens.
-
-(as an example if you need git: "apt install git")
 
 ## OTHERS
 <sub>Last update : 2018-2019</sub>
