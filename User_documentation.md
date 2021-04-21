@@ -61,6 +61,11 @@ optional arguments:
                         feature during runtime.
   -n NUMBER_CPU, --number_cpu NUMBER_CPU
                         Optional. Specify the number of cpu cores to use while compiling.Useful if your computer can't handle the process at full power.
+  --json                Optional. Return a json which contain importants
+                        informations.
+  --mount_host_dev      Optional. permit us to use the local file without
+                        recreate the images
+
 ```
 Here are some examples to get you started:
 - A simple compilation: `kernel_generator.py` (nothing else !)
