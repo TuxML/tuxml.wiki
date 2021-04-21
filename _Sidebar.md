@@ -5,4 +5,8 @@
   - [How to (re)generate TuxML images](Dev_documentation#how-to-regenerate-tuxml-images)
   - [How to delete old images of TuxML ?](Dev_documentation#how-to-delete-old-images-of-tuxml-)
   - [How to mount your code without generate images when debugging ?](Dev_documentation#how-to-mount-your-code-without-generate-images-when-debugging-)
+  - [How works the API ?](Dev_documentation#how-works-the-api-)
+  - [How to modify Dockerfiles ?](Dev_documentation#how-to-modify-dockerfiles-)
+  - [What is the mains sections of code ?](Dev_documentation#what-is-the-mains-sections-of-code-)
   - [How to debug inside a running TuxML container ?](Dev_documentation#how-to-debug-inside-a-running-tuxml-container-)
+  - [Others](Dev_documentation#others)

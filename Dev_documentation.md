@@ -5,7 +5,8 @@
 When you modify the source of TuxML you will need to regenerate de docker images of TuxML for use it.  
 This need is specific for every changement of source code in the folder `./compilation`.  
 
-Before use it, you should delete the old images of TuxML, it's detailed here (ADD LINK HERE ***)
+Before use it, you should delete the old images of TuxML, it's detailed here "[How to delete old images of TuxML ?](Dev_documentation#how-to-delete-old-images-of-tuxml-)"
+
 
 You should execute the script `docker_image_tuxml.py` with `python3` who is inside the folder `./docker_management` :  
 ```sh
@@ -21,7 +22,7 @@ For finish, it's interesting to know that there are a way who permit to don't al
 You wan use the specific options `--mount_host_dev` like :  
 `python3 kernel_generator.py --local --dev 1 --tiny --mount_host_dev`
 
-This option is more detailed here (ADD LINK HERE ***).
+This option is more detailed here "[How to mount your code without generate images when debugging ?](Dev_documentation#how-to-mount-your-code-without-generate-images-when-debugging-)".
 
 ## How to delete old images of TuxML ?
 
@@ -103,6 +104,6 @@ CONTAINER ID        IMAGE                  COMMAND             CREATED          
 ~$ docker cp test.py 213ef20be8ab:/source/test.py
 ```
 
-## OTHERS
+## Others
 <sub>Last update : 2018-2019</sub>
 Here is our [code recovery manual](files/Reuse_The_Code_Manual.pdf "Reuse the code manual"). You will find an overview as well as information on our tools and scripts, and the operation of the project
