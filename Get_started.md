@@ -3,13 +3,13 @@
 # Fast run
 
 1. `git clone https://github.com/TuxML/tuxml.git`
-2. `python3 kernel_generator.py` **/!\ ERROR tuxml/tartuxml-gcc6:prod not found**
+2. `python3 kernel_generator.py`
 
 ## Example of others commands
 
 All the possible arguments are documented in the [User's documentation](User_documentation) section.
 
-- A simple compilation: **ERROR**
+- A simple compilation:
   `python3 kernel_generator.py` 
 - With unit testing: **TO CHECK**
   `python3 kernel_generator.py --unit-testing` 
