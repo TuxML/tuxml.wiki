@@ -7,7 +7,7 @@ In this page, you will find all useful details for an user to go further in this
 Table of content :
 
 - [User's documentation](#users-documentation)
-  - [Pull the TuxML project](#pull-the-tuxml-project)
+  - [Clone the TuxML project](#clone-the-tuxml-project)
   - [kernel_generator.py](#kernel_generatorpy)
     - [1. Requirement](#1-requirement)
     - [2. How to use it](#2-how-to-use-it)
@@ -16,9 +16,9 @@ Table of content :
   - [What's next](#whats-next)
 
 
-## Pull the TuxML project
+## Clone the TuxML project
 
-To begin, you need to pull git repositories where you want to have TuxML :  
+To begin, you need to clone the git repositories of TuxML where you want to have it :  
 `git clone https://github.com/TuxML/tuxml.git`
 
 Or if you don't want to use git, you can download the .zip and move manually TuxML where you want.
