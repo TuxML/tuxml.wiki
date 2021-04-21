@@ -12,7 +12,7 @@ All the possible arguments are documented in the [User's documentation](User_doc
 - A simple compilation:
   `python3 kernel_generator.py` 
 - With unit testing: **TO CHECK**
-  `python3 kernel_generator.py --unit-testing` 
+  `python3 kernel_generator.py --unit_testing` 
 - With a custom .config file: **TO CHECK**
   `python3 kernel_generator.py --config /.config` 
 - With gcc version 8 : **TO CHECK**
